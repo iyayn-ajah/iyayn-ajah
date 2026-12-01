@@ -22,11 +22,6 @@
 
 ---
 
-### 📊 My Stats
-<p align="center">
-  <a href="[https://github.com/iyayn-ajah](https://github.com/iyayn-ajah)"> <img  alt="Iyayn's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/iyayn-ajah?cardType=github&theme=github-dark&preferLogin=true" />  </a>
-
-
 <h2 align="center">📊 Stats</h2>
   <div align="center">
   <img width="390" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=iyayn-ajah&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
